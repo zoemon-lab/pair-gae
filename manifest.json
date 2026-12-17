@@ -1,0 +1,27 @@
+{
+  "name": "ペアガエ｜ペア・班づくり",
+  "short_name": "ペアガエ",
+  "description": "名簿から、これまでの組み合わせをおぼえて「前と同じにならない」ペアや3〜6人の班を作ります。男女を混ぜる・離したい組を離す・学力の高い人と低い人を組ませる（教え合い）などの条件も。奇数のときは3人組に。大きく映す・印刷も。",
+  "id": "/pair-gae/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0284c7",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
